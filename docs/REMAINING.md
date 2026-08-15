@@ -2,7 +2,11 @@
 
 ## Known limitations (MVP)
 
-- Production Laravel laundry/booking/SparkleGo source was not in this repository, so linen lease ships as a native service with adapters rather than a patch inside `app.aerosparkle.com`.
+- Production Laravel / mobile / SparkleGo source is not cloneable from GitLab
+  without `GITLAB_TOKEN` (`gitlab.com/muhamadyazdi` has no public projects).
+  Linen lease therefore ships as a native webbooking service with adapters
+  rather than a patch inside `app.aerosparkle.com`. See
+  [`EXISTING_ARCHITECTURE.md`](EXISTING_ARCHITECTURE.md).
 - eGHL and OneSignal run in mock/in-process mode until merchant and app credentials are configured.
 - Individual serialized towel / RFID tracking is schema-ready (`linen_serialized_assets`) but unused.
 - Route optimization, AI forecasting, and ERP replacement are out of scope.
@@ -13,6 +17,7 @@
 
 ## Phase 2 recommendations
 
+0. Clone the Laravel monolith (and SparkleGo / mobile, if separate) from GitLab, then replace inferred join points with real table/column names.
 1. Join customer IDs to the Laravel user table once that repo is available; do not fork identity.
 2. Add linen charges as a line type on the existing laundry payment cart so one eGHL session can settle mixed baskets.
 3. Expose `/api/linen/exchanges` assigned jobs inside SparkleGo next to laundry jobs.

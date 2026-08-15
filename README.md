@@ -31,7 +31,8 @@ Password for all demo users: `demo1234`
 
 ## Docs
 
-- [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md) — inspection notes and plan
+- [`docs/EXISTING_ARCHITECTURE.md`](docs/EXISTING_ARCHITECTURE.md) — live Laravel + LINOS + GitLab inspection
+- [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md) — reuse / extend / new / migrate / test plan
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 - [`docs/API.md`](docs/API.md)
 - [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) — feature flag, migrate, rollback

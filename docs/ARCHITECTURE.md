@@ -1,5 +1,9 @@
 # Architecture summary
 
+Inspection of the live Laravel portal, LINOS Hotel/Airlines, and this webbooking
+repo is in [`EXISTING_ARCHITECTURE.md`](EXISTING_ARCHITECTURE.md).
+The technical plan is in [`IMPLEMENTATION_PLAN.md`](IMPLEMENTATION_PLAN.md).
+
 ```text
 Browser SPA (public/)
   -> /api (portable server or Netlify function)
@@ -10,6 +14,11 @@ Browser SPA (public/)
 ```
 
 **Business authority lives in the service.** Menu visibility is not authorization.
+
+Linen lease is a dedicated domain. It does **not** reuse production
+`bookings.status` (`New → … → Cancelled`). Those rows are per-order laundry /
+aircond / housekeeping jobs. Exchange jobs have their own custody stages.
+Payments join the existing eGHL cart/batch model through adapters.
 
 ## Invariants
 
