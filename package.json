@@ -1,0 +1,21 @@
+{
+  "name": "aerosparkle-webbooking",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AeroSparkle mobile web booking platform — linen lease service",
+  "scripts": {
+    "dev": "node scripts/portable-server.mjs",
+    "start": "node scripts/portable-server.mjs",
+    "check": "node --check scripts/portable-server.mjs && node --check src/core/service.mjs && node --check src/core/inventory.mjs && node --check src/core/model.mjs && node --check src/adapters/eghl.mjs",
+    "test": "node --test test/**/*.test.mjs",
+    "db:migrate": "node scripts/migrate.mjs",
+    "seed:demo": "node scripts/seed-demo.mjs"
+  },
+  "dependencies": {
+    "postgres": "^3.4.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
